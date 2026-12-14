@@ -79,7 +79,7 @@
 				<groupId>com.mycila.maven-license-plugin</groupId>
 				<artifactId>maven-license-plugin</artifactId>
 				<configuration>
-					<excludes>
+					<excludes combine.children="append">
 						<exclude>**/*.txt</exclude>
 						<exclude>LICENSE</exclude>
 						<exclude>src/test/resources/**</exclude>
